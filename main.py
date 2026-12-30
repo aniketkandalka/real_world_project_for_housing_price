@@ -35,7 +35,7 @@ def build_pipeline(num_attribs,cat_attribs):
     ])
     return full_pipeline
 
-if not os.path.exists(MODEL_FILE):
+if not os.path.exists(MODEL_FILE) or not os.path.exists(PIPELINE_FILE):
     #lets train the model
     # load the dataset
     housing = pd.read_csv("housing.csv")
